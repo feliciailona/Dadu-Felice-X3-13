@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="$zIboG2dx$0-nqqy:lQG">myImage</variable><variable id="xUOX(]o8IPH?072zgB:h">list</variable><variable id="3`U,JWd_g]y|[fnqdZ^R">dice1</variable></variables><block type="function_definition" id="|/%o!KbPw-i;qFV1;g7l" x="0" y="0"><mutation name="RollDice" functionid="`i}Z2o|$)tI-7FP1x[|U"></mutation><field name="function_name">RollDice</field><statement name="STACK"><block type="device_show_image_offset" id="X_MKuy{pn9|$yR12^`zY"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="O6C8%CWh#UabQJU$W0bq"><value name="LIST"><block type="variables_get" id="+CDub~]-hMau4PII,0Kl"><field name="VAR" id="xUOX(]o8IPH?072zgB:h">list</field></block></value><value name="INDEX"><shadow type="math_number" id="qN,yV%7rXC@~$-1mj)nE"><field name="NUM">0</field></shadow><block type="device_random" id="%ozFZ[uw5xZ^n+.Pq6}m"><value name="min"><shadow type="math_number" id="A#t-Fe-}mPJ1{A}.*4N1"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="A7`N)s9NyxVCq+vvWvvy"><field name="NUM">5</field></shadow></value></block></value></block></value><value name="offset"><shadow type="math_number" id="7aPzn8mW.8Ff3mNhC4:,"><field name="NUM">0</field></shadow></value><value name="interval"><shadow type="math_number" id="!fY;(yn7!O%U)V~IErYt"><field name="NUM">400</field></shadow></value></block></statement></block><block type="function_definition" id="PEG|`}@eDC6hgmSu:jxy" x="-398" y="175"><mutation name="SetDicePattern" functionid="D:H[o=-*EoL9PKOupk;^"></mutation><field name="function_name">SetDicePattern</field><statement name="STACK"><block type="variables_set" id="TJZQHr|(cQHD{#tPP$e2"><field name="VAR" id="xUOX(]o8IPH?072zgB:h">list</field><value name="VALUE"><block type="lists_create_with" id="G@K8,a!98heg%}WY[$iC" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><shadow type="math_number" id="|`Ag4Dc/Wnxu!xN8Y%M)"><field name="NUM">0</field></shadow><block type="device_build_image" id="j3G%kksB7[Mi|s?R!ahQ"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><shadow type="math_number" id="U%Yr.#2%0yI5~2$;@kv("><field name="NUM">0</field></shadow><block type="device_build_image" id="PUhT$7rtbKm|hTGRa|FI"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . . . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><shadow type="math_number" id="A_mAow1(+sYCM7uaCSGn"><field name="NUM">0</field></shadow><block type="device_build_image" id="q-+deDHD]c~*nlk%vuiT"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . # . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><shadow type="math_number" id="1XDe}up?-zb;xI^*@Fc2"><field name="NUM">0</field></shadow><block type="device_build_image" id="wz;Jz7FZ(~$~ZKT/![N;"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><shadow type="math_number" id="hLmYdP;-eAE{$b-2m#ok"><field name="NUM">0</field></shadow><block type="device_build_image" id="FJ26KbQ]O;Tm2:%T-+~7"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><shadow type="math_number" id="@{V6dwngc8dDx61nM|%~"><field name="NUM">0</field></shadow><block type="device_build_image" id="MDloI.mOM+(w,cW[mU1Y"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block><block type="device_gesture_event" id="SBHqn?qr?4XSTahD*A]o" x="268" y="169"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="function_call" id="010dL]7qO$%In7h2i$mY"><mutation name="RollDice" functionid="`i}Z2o|$)tI-7FP1x[|U"></mutation></block></statement></block><block type="pxt-on-start" id="3tCdUxpFcqD2$ULFFJsd" x="408" y="313"><statement name="HANDLER"><block type="function_call" id="kc0g*3DQ?0#Y)9,U9,C8"><mutation name="RollDice" functionid="`i}Z2o|$)tI-7FP1x[|U"></mutation><next><block type="function_call" id="{${]fIl_OXE.~Xt{7GNW"><mutation name="SetDicePattern" functionid="D:H[o=-*EoL9PKOupk;^"></mutation></block></next></block></statement></block></xml>
